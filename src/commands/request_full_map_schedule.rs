@@ -8,6 +8,7 @@ use poise::Modal as _;
 
 use crate::commands::common::guild_id;
 use crate::utils::db::NewFullMapRequest;
+use crate::utils::entitlement::{self, FullMapScheduling};
 use crate::utils::review;
 use crate::{Data, Error};
 
@@ -95,6 +96,21 @@ pub async fn request_full_map_schedule(
         base.send(
             poise::CreateReply::default()
                 .content("Already approved — set one up with `/schedule-report`.")
+        )
+        .await?;
+        return Ok(());
+    }
+
+    // While the gate is open there is nothing to apply for, and a request filed
+    // anyway would only sit in the reviewers' queue. With `ApprovalFlag` back in
+    // `scheduling()` this is the check above again, so it needs no undoing.
+    if entitlement::scheduling().is_allowed(&guild).await {
+        base.send(
+            poise::CreateReply::default()
+                .content(
+                    "No request needed right now — every server can schedule the world map. \
+                     Pick it in `/schedule-report`.",
+                )
         )
         .await?;
         return Ok(());
