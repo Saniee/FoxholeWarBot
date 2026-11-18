@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! The one HTTP client every outbound call goes through.
 
 use std::sync::OnceLock;

@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 use serde::{Deserialize, Serialize};
 
 pub type Maps = Vec<String>;

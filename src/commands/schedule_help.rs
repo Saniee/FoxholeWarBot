@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 use crate::{Context, Error};
 
 /// Explains how scheduled reports are timed, and how timezones are handled.

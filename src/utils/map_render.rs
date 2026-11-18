@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! Fetch-revalidate-render, for one region or for the whole world map.
 //!
 //! `/get-map` and the scheduled report tick used to carry their own near-identical

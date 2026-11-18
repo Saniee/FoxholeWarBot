@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! Scheduled map reports. See `specs/scheduling.md`.
 
 use std::str::FromStr;

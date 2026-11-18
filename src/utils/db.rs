@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 use sqlx::{postgres::PgPoolOptions, FromRow, PgPool};
 
 /// A Foxhole live shard. `shard` in the database stores [`Shard::api_url`],

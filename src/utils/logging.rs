@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! Where log records go: a quiet console, a readable file, and a verbose file.
 //!
 //! The console is what someone watching `docker compose logs` reads, so it

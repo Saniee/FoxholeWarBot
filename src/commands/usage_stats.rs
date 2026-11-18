@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! `/usage-stats` — how much the bot is actually being used, globally.
 //!
 //! Reviewer-gated and always ephemeral, like `/full-map-requests`: the numbers

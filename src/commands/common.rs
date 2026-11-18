@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! Helpers shared by the command modules: guild-settings lookup, visibility-aware
 //! deferral, and the map-name autocomplete that three commands need.
 

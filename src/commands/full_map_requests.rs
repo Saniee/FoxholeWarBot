@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! The reviewer side of the full-map scheduling gate: the fallback for when the
 //! requests channel isn't configured, isn't reachable, or the buttons on an old
 //! post have scrolled out of reach.

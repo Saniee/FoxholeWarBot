@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! Turning a picked cadence into a cron expression, and a timezone name into a
 //! zone. See `specs/schedule-input.md`.
 //!

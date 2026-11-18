@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 pub mod api_definitions;
 pub mod cache;
 pub mod cron;

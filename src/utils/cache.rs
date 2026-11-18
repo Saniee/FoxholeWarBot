@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! On-disk JSON cache for Foxhole War API responses, under `./cache/`.
 //!
 //! Nothing here is durable state — it exists to serve `304 Not Modified`
