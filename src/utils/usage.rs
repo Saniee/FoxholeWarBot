@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! Usage counters: what gets counted, under what name, and the one place a
 //! failed count is swallowed. See `specs/usage-stats.md`.
 //!

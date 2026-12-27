@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 use poise::serenity_prelude as serenity;
 
 use crate::commands::common::{

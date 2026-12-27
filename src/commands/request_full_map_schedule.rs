@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! The applicant side of the full-map scheduling gate
 //! (`specs/premium-full-map.md`).
 

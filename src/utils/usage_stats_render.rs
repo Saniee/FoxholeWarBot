@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! PNG dashboard for the reviewer-only `/usage-stats` command.
 
 use std::collections::HashMap;

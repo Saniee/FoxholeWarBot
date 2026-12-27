@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! Per-region map compositing: background hex + dynamic icons + optional labels.
 //!
 //! All placement and sizing constants live in [`RenderConfig`] and are expressed as

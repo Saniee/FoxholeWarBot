@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! The 53 world-conquest regions: their API identifiers, the names the game
 //! actually displays, and their position on the hex grid.
 //!

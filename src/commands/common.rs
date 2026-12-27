@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! Helpers shared by the command modules: guild-settings lookup, visibility-aware
 //! deferral, and the map-name autocomplete that three commands need.
 
@@ -38,7 +40,7 @@ pub const NO_CHOICE: &str = "-";
 pub const FULL_MAP_TARGET: &str = "full-map";
 
 /// Label for the sentinel, in the picker where a region name would be.
-const FULL_MAP_LABEL: &str = "The whole world map (needs approval to schedule)";
+const FULL_MAP_LABEL: &str = "The whole world map";
 
 /// The guild's Discord id as the `i64` the database stores.
 ///

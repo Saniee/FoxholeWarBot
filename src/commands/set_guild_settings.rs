@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 use crate::commands::common::{autocomplete_timezone, guild_id};
 use crate::utils::cache::refresh_maps;
 use crate::utils::db::Shard;

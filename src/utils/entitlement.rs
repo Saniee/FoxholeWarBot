@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! Who may put a full-map report on a timer.
 //!
 //! See `specs/premium-full-map.md`. Today the answer is one boolean on

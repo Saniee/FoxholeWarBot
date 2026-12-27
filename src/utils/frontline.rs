@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! The influence field behind the frontline overlay, and its zero contour.
 //!
 //! Pure geometry: world-space points in, polylines in world space out. Nothing

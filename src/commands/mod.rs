@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 pub mod common;
 pub mod full_map;
 pub mod full_map_requests;

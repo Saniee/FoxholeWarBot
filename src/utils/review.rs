@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Saniee <saniee@saniee.dev>
+
 //! The review surface for full-map schedule requests: the embed a reviewer sees,
 //! the Approve/Deny buttons, and who is allowed to press them.
 //!
